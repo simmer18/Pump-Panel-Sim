@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fire Pump Simulator</title><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css"><meta name="theme-color" content="#c1121f"></head>
+<body><main class="app">
+<header class="hero"><div class="badge">PUMP</div><div><div class="kicker">METRIC TRAINING SIMULATOR</div><h1>Fire Truck Pump Simulator</h1><p>kPa pressure · 45 mm / 65 mm / 100 mm hose</p></div></header>
+<section class="panel"><div class="gaugeCard"><div class="label">Intake</div><div class="gauge"><span id="intakePressure">0</span><small>kPa</small></div></div><div class="gaugeCard main"><div class="label">Pump Discharge Pressure</div><div class="gauge"><span id="pdp">0</span><small>kPa</small></div></div><div class="gaugeCard"><div class="label">Tank Level</div><div class="gauge"><span id="tankLevel">100</span><small>%</small></div></div></section>
+<section class="controls"><div><label>Throttle / RPM</label><input id="rpm" type="range" min="700" max="2200" value="900" step="25"><strong><span id="rpmValue">900</span> RPM</strong></div><div class="buttons"><button id="tankToPump">Tank to Pump: OFF</button><button id="hydrantSupply">Hydrant Supply: OFF</button><button id="tankFill">Tank Fill: OFF</button><button id="reset">Reset</button></div></section>
+<section class="card"><h2>Discharges</h2><div id="lineList"></div><button class="add" id="addLine">+ Add Discharge Line</button></section>
+<section class="card"><h2>Scenario Mode</h2><select id="scenarioSelect"><option value="basic">45 mm handline from tank</option><option value="hydrant">Establish hydrant supply</option><option value="second">Add second attack line</option><option value="master">Supply high-flow 65 mm line</option></select><button id="loadScenario">Load Scenario</button><div id="scenarioGoal" class="goal"></div></section>
+<section class="card"><h2>Status / Warnings</h2><div id="warnings"></div></section>
+<section class="card note"><h2>Training Notes</h2><p>This is a simplified learning simulator. It is not a replacement for department SOPs, pump charts, instructor guidance, or real apparatus training.</p></section>
+</main><script src="/app.js"></script></body></html>

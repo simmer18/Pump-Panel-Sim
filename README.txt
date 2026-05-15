@@ -1,0 +1,1 @@
+Vercel-ready static PWA. Upload inside contents to GitHub, import into Vercel, deploy.
